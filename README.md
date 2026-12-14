@@ -17,11 +17,11 @@
 |  2  | A52994       | Cao Thế Duy     | @caoduypt2000-blip | Xây dựng và code ít nhất 10 câu hỏi (lọc, sắp xếp, groupby, pivot),  tổng hợp theo khu vực, loại phòng, phân tích theo hoạt động của chủ nhà | Hoàn thiện |
 |  3  | A53657       | Nguyễn Đàm Phúc | @orangecoww        | Vẽ ít nhất 5 biểu đồ có tiêu đề, nhãn, nhận xét, tổng hợp ít nhất 3 phát hiện và đề xuất                                                     | Hoàn thiện |                                                    |         |
 
-# 4.Nguồn dữ liệu:
-- Tên bộ dữ liệu:  AB_NYC_2019.csv\
-- Nguồn: Kaggle\
-- Nội dung: Dữ liệu về hoạt động cho thuê Airbnb tại New York năm 2019\
-- Số lượng thuộc tính: 16 columns
+## 4. Nguồn dữ liệu:
+- Tên bộ dữ liệu: [AB_NYC_2019.csv](./AB_NYC_2019.csv)
+- Nguồn: [Kaggle](https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data)
+- Nội dung: Dữ liệu về hoạt động cho thuê Airbnb tại New York năm 2019
+- Số lượng thuộc tính: 16 cột
 
 # 5.Công nghệ và thư viện sử dụng:
 - Ngôn ngữ lập trình: Python\
