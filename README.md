@@ -8,7 +8,7 @@
 # 2.Thành viên:
 1) A53586 - Đinh Đức Toàn
 2) A52994 - Cao Thế Duy
-3) A43657 - Nguyễn Đàm Phúc
+3) A53657 - Nguyễn Đàm Phúc
 
 # 3.Bảng phân công và tiến độ
 | STT | Mã sinh viên | Họ và tên       | Tài khoản Github   | Công việc được giao                                                                                                                          | Tiến độ    |
@@ -29,4 +29,29 @@
 - Thư viện trực quan hóa dữ liệu: Matlibplot, Seaborn\
 - Môi trường và công cụ phát triển: Jupyter Notebook, Github
 
-# 6.Hướng dẫn cài đặt
+# 6.Hướng dẫn cài đặt:
+**Yêu cầu:** Python 3.11 trở lên, Git (hoặc tải repo dạng ZIP).
+
+**Bước 1. Tải dự án về máy**
+```bash
+git clone https://github.com/DucToann-ex/BTL_New_York_City_Airbnb_Open_Data.git
+cd BTL_New_York_City_Airbnb_Open_Data
+```
+Không dùng Git: bấm **Code > Download ZIP** trên GitHub, giải nén rồi mở terminal tại thư mục đó.
+
+**Bước 2. Cài các thư viện cần thiết**
+```bash
+pip install numpy pandas matplotlib notebook
+```
+Nếu đã cài Anaconda thì có thể bỏ qua bước này.
+
+**Bước 3. Mở notebook**
+```bash
+jupyter notebook BTL_Airbnb.ipynb
+```
+
+**Bước 4. Chạy chương trình**
+
+Chọn **Run > Run All Cells** để chạy toàn bộ từ trên xuống dưới. Notebook tự đọc dữ liệu từ GitHub; nếu mất mạng thì dùng file `AB_NYC_2019.csv` trong cùng thư mục.
+
+**Kết quả:** các bảng và biểu đồ hiện ngay trong notebook, đồng thời tạo ra file `AB_NYC_2019_clean.csv` (48.884 dòng, 20 cột).
